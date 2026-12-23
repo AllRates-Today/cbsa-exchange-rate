@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Canada Border Services Agency — 137 rates, first 60 shown. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Canada Border Services Agency — 137 rates, first 60 shown. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -42,7 +42,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | AMD | CAD | reference | 0.00392 |
 | AOA | CAD | reference | 0.00155 |
 | ARS | CAD | reference | 0.00089 |
-| AUD | CAD | reference | 0.9337 |
+| AUD | CAD | reference | 0.9328 |
 | AWG | CAD | reference | 0.78751 |
 | AZN | CAD | reference | 0.83944 |
 | BBD | CAD | reference | 0.72114 |
@@ -51,14 +51,14 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | BIF | CAD | reference | 0.00047 |
 | BND | CAD | reference | 1.10624 |
 | BOB | CAD | reference | 0.11785 |
-| BRL | CAD | reference | 0.2538 |
+| BRL | CAD | reference | 0.2534 |
 | BSD | CAD | reference | 1.44229 |
 | BWP | CAD | reference | 0.09679 |
 | BZD | CAD | reference | 0.69121 |
 | CDF | CAD | reference | 0.00062 |
-| CHF | CAD | reference | 1.6617 |
+| CHF | CAD | reference | 1.6597 |
 | CLP | CAD | reference | 0.00142 |
-| CNY | CAD | reference | 0.2146 |
+| CNY | CAD | reference | 0.2139 |
 | COP | CAD | reference | 0.00042 |
 | CRC | CAD | reference | 0.00316 |
 | CUP | CAD | reference | 0.05708 |
@@ -71,28 +71,28 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | EGP | CAD | reference | 0.02658 |
 | ERN | CAD | reference | 0.09514 |
 | ETB | CAD | reference | 0.00862 |
-| EUR | CAD | reference | 1.5405 |
+| EUR | CAD | reference | 1.5354 |
 | FJD | CAD | reference | 0.61203 |
 | FKP | CAD | reference | 1.86336 |
-| GBP | CAD | reference | 1.8395 |
+| GBP | CAD | reference | 1.8354 |
 | GEL | CAD | reference | 0.54704 |
 | GHS | CAD | reference | 0.11898 |
 | GMD | CAD | reference | 0.01902 |
 | GNF | CAD | reference | 0.00016 |
 | GTQ | CAD | reference | 0.18441 |
 | GYD | CAD | reference | 0.00664 |
-| HKD | CAD | reference | 0.1838 |
+| HKD | CAD | reference | 0.1832 |
 | HNL | CAD | reference | 0.05269 |
 | HTG | CAD | reference | 0.01079 |
 | HUF | CAD | reference | 0.0042 |
 | IDR | CAD | reference | 0.000078 |
 | ILS | CAD | reference | 0.43347 |
-| INR | CAD | reference | 0.01558 |
+| INR | CAD | reference | 0.01547 |
 | IQD | CAD | reference | 0.00093 |
 | ISK | CAD | reference | 0.01125 |
 | JMD | CAD | reference | 0.00892 |
 | JOD | CAD | reference | 2.03425 |
-| JPY | CAD | reference | 0.0089 |
+| JPY | CAD | reference | 0.00888 |
 | KES | CAD | reference | 0.0109 |
 | KHR | CAD | reference | 0.00035 |
 | KPW | CAD | reference | 0.01057 |
