@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-25 by Canada Border Services Agency — 137 rates, first 60 shown. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-29 by Canada Border Services Agency — 137 rates, first 60 shown. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
